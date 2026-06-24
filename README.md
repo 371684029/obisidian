@@ -10,6 +10,16 @@ ai树洞
 - **教程**：从安装到日常使用，再到进阶增强，配套详细文档，照着做即可上手。
 - **私有 & 本地**：笔记保存在本地电脑，通过私有 git 仓库 +访问令牌做备份/同步，不公开。
 
+## 三种安装方式（任选其一）
+
+| 方式 | 怎么用 | 适合 | 状态 |
+| --- | --- | --- | --- |
+| **skills 安装法**（最无脑） | 克隆本仓库 → 在仓库里启动 `opencode` → 输入 `/setup`，AI 自动装好一切 | 已装 opencode | ✅ 可用，见 [`docs/06-skills-install.md`](docs/06-skills-install.md) |
+| **脚本安装法** | 双击 `install.ps1` 一键装机 | 全新电脑 | ⏳ 待实现 |
+| **手动教程** | 照 [`docs/01-install.md`](docs/01-install.md) 复制粘贴 | 想了解细节/排错 | ✅ 可用 |
+
+> 一句话分工：**脚本/技能负责"装"，技能负责"AI 会干活"，教程负责"看不懂时查"。**
+
 ## 文档导航
 
 | 文档 | 内容 |
@@ -19,12 +29,13 @@ ai树洞
 | [`docs/03-opencode.md`](docs/03-opencode.md) | 用 opencode 操作笔记（agent 用法） |
 | [`docs/04-extend.md`](docs/04-extend.md) | 渐进式增强路线与插件清单 |
 | [`docs/05-privacy.md`](docs/05-privacy.md) | 私有、本地与同步、隐私方案 |
+| [`docs/06-skills-install.md`](docs/06-skills-install.md) | skills 安装法（用 opencode 一键装好） |
 
 ## 现状 / Roadmap
 
 - [x] 文档骨架与教程初稿
+- [x] skills 安装法：`/setup` 安装技能 + 笔记技能（`/daily`、`/note`、`/search`、`/weekly`、`/inbox`）
 - [ ] Windows 一键安装脚本（待确认后编写，遵循「先问再建脚本」约定）
-- [ ] opencode 自定义命令（笔记技能，`.opencode/commands/`）
 - [ ] Obsidian 插件预置
 - [ ] 私有同步与加密
 

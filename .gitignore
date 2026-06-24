@@ -1,0 +1,9 @@
+# opencode 运行时在 .opencode/ 下自动生成的内容（不应提交）
+.opencode/node_modules/
+.opencode/package.json
+.opencode/package-lock.json
+.opencode/bun.lock
+.opencode/.gitignore
+
+# opencode 本地数据/凭据
+auth.json
